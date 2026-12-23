@@ -328,7 +328,7 @@ const RAW_RUNTIME_STATE =
         "packageDependencies": [\
           ["@commitlint/ensure", "npm:21.2.3"],\
           ["@commitlint/types", "npm:21.2.3"],\
-          ["es-toolkit", "npm:1.52.0"]\
+          ["es-toolkit", "npm:1.54.0"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -389,7 +389,7 @@ const RAW_RUNTIME_STATE =
           ["@types/node", "npm:24.19.2"],\
           ["cosmiconfig", "virtual:2935d8d494f2d99ee9f3755065f30fc3a3f7739760c1c9779dca1aa07c6027fb2ed4512f0c8db45cca255caac73890639393e9b10d03f99324fdb3ec3b767281#npm:9.0.2"],\
           ["cosmiconfig-typescript-loader", "virtual:2935d8d494f2d99ee9f3755065f30fc3a3f7739760c1c9779dca1aa07c6027fb2ed4512f0c8db45cca255caac73890639393e9b10d03f99324fdb3ec3b767281#npm:6.3.0"],\
-          ["es-toolkit", "npm:1.52.0"],\
+          ["es-toolkit", "npm:1.54.0"],\
           ["is-plain-obj", "npm:4.1.0"],\
           ["picocolors", "npm:1.1.1"],\
           ["typescript", "patch:typescript@npm%3A5.9.3#optional!builtin<compat/typescript>::version=5.9.3&hash=5786d5"]\
@@ -438,7 +438,7 @@ const RAW_RUNTIME_STATE =
           ["@commitlint/config-validator", "npm:21.2.3"],\
           ["@commitlint/resolve-extends", "npm:21.2.3"],\
           ["@commitlint/types", "npm:21.2.3"],\
-          ["es-toolkit", "npm:1.52.0"],\
+          ["es-toolkit", "npm:1.54.0"],\
           ["global-directory", "npm:5.0.0"],\
           ["resolve-from", "npm:5.0.0"]\
         ],\
@@ -2636,10 +2636,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["es-toolkit", [\
-      ["npm:1.52.0", {\
-        "packageLocation": "./.yarn/cache/es-toolkit-npm-1.52.0-3aa2c235e8-d36768a16c.zip/node_modules/es-toolkit/",\
+      ["npm:1.54.0", {\
+        "packageLocation": "./.yarn/cache/es-toolkit-npm-1.54.0-9312393c33-0c44538ce3.zip/node_modules/es-toolkit/",\
         "packageDependencies": [\
-          ["es-toolkit", "npm:1.52.0"]\
+          ["es-toolkit", "npm:1.54.0"]\
         ],\
         "linkType": "HARD"\
       }]\
